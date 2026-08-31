@@ -15,7 +15,7 @@ Java backend systems with Spring Boot, and MySQL/JDBC-based applications<br>open
 ---
 [![](https://komarev.com/ghpvc/?username=Jahirkhan7932&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->##
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **Jahirkhan7932/Jahirkhan7932** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
