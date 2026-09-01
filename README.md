@@ -1,5 +1,5 @@
 # 💫 About Me:
-Java backend systems with Spring Boot, and MySQL/JDBC-based applications<br>open-source Java and Python backend projects<br>Spring Boot and backend system design<br>Spring Boot, Machine Learning, and Computer Vision (OpenCV, MediaPipe)<br>Java, Spring Boot, MySQL, JDBC, and full-stack development<br>
+🔭 - Java backend systems with Spring Boot, and MySQL/JDBC-based applications<br>🌱 - Open-source Java and Python backend projects<br>👯 - Spring Boot and backend system design<br>🤔 - Spring Boot, Machine Learning, and Computer Vision (OpenCV, MediaPipe)<br>💬- Java, Spring Boot, MySQL, JDBC, and full-stack development<br>
 
 
 ## 🌐 Socials:
